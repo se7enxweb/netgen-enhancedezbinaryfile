@@ -43,7 +43,8 @@ class enhancedezbinaryfileInfo
     {
         return array(
             'Name' => "enhancedezbinaryfile",
-            'Version' => "4.5.0",
+            'Version' => "5.0.1",
+            'Official status' => "Deprecated",
             'Copyright' => "Copyright (c) 2011 Leiden Tech",
             'Info_url' => "http://www.leidentech.com",
             'License' => "GNU General Public License v2.0"

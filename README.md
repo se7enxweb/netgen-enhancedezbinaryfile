@@ -73,3 +73,5 @@ as published by the Free Software Foundation; either version 2 of the License, o
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied 
 warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+**Official status:** Officially Deprecated for Exponential 6.

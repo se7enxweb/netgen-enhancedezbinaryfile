@@ -1,7 +1,7 @@
 {
     "name": "netgen/enhancedezbinaryfile",
     "description": "The Enhanced eZBinaryfile datatype makes it possible to use the information collector functionality to allow (anonymous) users to send/upload files as attachments.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -17,6 +17,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "enhancedezbinaryfile",
         "branch-alias": {
             "dev-master": "5.x-dev"
